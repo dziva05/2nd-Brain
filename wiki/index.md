@@ -23,7 +23,7 @@ related:
 
 # Wiki Index
 
-Last updated: 2026-04-15 | Total pages: 34 | Sources ingested: 2
+Last updated: 2026-06-13 | Total pages: 45 | Sources ingested: 3
 
 Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[getting-started]]
 
@@ -91,3 +91,39 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 ## Domains
 
 <!-- Add domain entries here after scaffold -->
+
+---
+
+## Personal Second Brain (ingested 2026-06-13)
+
+Source: `.raw/Dumping Ground.md` — Google Gemini activity export, Apr–May 2026
+
+### 00_FRAMEWORK (Operating System)
+
+- [[the-fog-machine]] — master psychological framework: The Fog vs. The Machine, three glitches, Floor/Ceiling protocol, Evidence Log (status: evergreen)
+- [[musashi-carpenter]] — The Carpenter metaphor, Musashi's five elements mapped to life, the small-field dilemma, polymath resolution (status: evergreen)
+- [[identity-warfare]] — Be-Do-Have framework, three-stage staircase, micro-evidence, Ghost of Primes, Mum's Three Principles (status: evergreen)
+
+### 01_DAILY_SCRIPTS (Routines & Protocols)
+
+- [[3-day-training-split]] — 3-day/1-hour Iron Density Split: push/pull/legs compressed into antagonistic supersets; Toji + vertical jump integration (status: current)
+- [[basketball-drose]] — D-Rose style: Stop & Go rhythm, paint navigation, below-the-rim finishing, shooting form optimization for two-motion hitch (status: current)
+- [[nootropics-stack]] — Dihexa, Modafinil, Noopept, Bromantane task-matched protocol; BPC-157, MK-677; Dihexa initiation meditation (status: current)
+
+### 02_ACTIVE_PROJECTS (Current Sprints)
+
+- [[data-analytics-roadmap]] — SQL → Power BI (PL-300) → Python/AI; A-level math book priority chapters; Evidence Log targets (status: active)
+- [[iam-analytics-role]] — IAM analytics target job: RBAC/ABAC, Entra ID, SailPoint, SC-300 + PL-300 certs, NIST frameworks (status: active)
+- [[toji-physique]] — Body recomp: 81kg → 68-72kg, V-taper priority muscles, nutrition macros, hip mobility, vert integration (status: active)
+
+### 03_IDEAS_ON_HOLD (Icebox)
+
+- [[longevity-protocols]] — Epigenetic reprogramming, hormetic stress, Methylene Blue, HBOT, keto cycling — researched, not yet implemented (status: on-hold)
+
+### 04_PROGRESS_LOGS (Evidence)
+
+- [[evidence-log]] — Daily execution tracking template: SQL, Power BI, math, gym, basketball; Floor streak tracker (status: active)
+
+### 05_COMPLETED_PAST (Archive)
+
+- [[uk-driving-theory-test]] — April 2026, completed. Saintly Driver framework, motorway studs, hazard perception double-click method (status: complete)
